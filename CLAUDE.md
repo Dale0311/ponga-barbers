@@ -23,7 +23,11 @@ Next.js (App Router), Tailwind CSS, TypeScript.
 
 
 ## Commands
-_To be added once the Next.js project is scaffolded (e.g. `npm run dev`, `npm run build`, `npm run lint`)._
+- `npm run dev` — start the local dev server (http://localhost:3000)
+- `npm run build` — production build (also type-checks)
+- `npm run lint` — ESLint
+
+Next.js 16.5: read `AGENTS.md` and the bundled docs in `node_modules/next/dist/docs/` before writing Next.js code.
 
 ## Architecture
 _To be added once the app exists._

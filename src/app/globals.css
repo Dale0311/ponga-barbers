@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Placeholder brand colors — replace once Ponga provides a logo/brand colors. */
+@theme inline {
+  --color-ink: #1c1a17;
+  --color-cream: #f5efe4;
+  --color-brass: #c8a24a;
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}

@@ -20,7 +20,7 @@ Next.js (App Router), Tailwind CSS, TypeScript.
 3. Challenge assumptions; say so when something is wrong, and correct it.
 4. When creating a feature, prefer adding new files. If an existing file must be modified, first explain which file, what will change, and why it is needed — then ask for permission before touching it.
 5. Explain things by breaking big topics into small, digestible pieces.
-6. Record recurring decisions in `reoccuring-task.md` so they can be reviewed and updated.
+
 
 ## Commands
 _To be added once the Next.js project is scaffolded (e.g. `npm run dev`, `npm run build`, `npm run lint`)._

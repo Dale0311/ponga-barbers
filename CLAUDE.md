@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 Website for Ponga Barbers (Dolores, Capas, Tarlac — in front of Waltermart).
-Status: planning stage — no app code yet.
+Status: Slice 0 done (app shell). Pages are built one "slice" at a time (Home, then Services, Hours, Barbers, Contact).
+Open business questions (full service list, who runs the site/bookings, cancellation policy) are in the TODO list of `business-facts.md`. Ask, don't guess.
+Slice plans live in `docs/plans/` (e.g. `slice-1-home.md`). Read the current slice's plan before working on it, and keep its Status line up to date.
 
 ## Source of truth
 `business-facts.md` holds all business data (hours, services, prices, staff, location).
@@ -26,8 +28,19 @@ Next.js (App Router), Tailwind CSS, TypeScript.
 - `npm run dev` — start the local dev server (http://localhost:3000)
 - `npm run build` — production build (also type-checks)
 - `npm run lint` — ESLint
+- `npm start` — serve the production build
 
-Next.js 16.5: read `AGENTS.md` and the bundled docs in `node_modules/next/dist/docs/` before writing Next.js code.
+No test runner is set up yet; use `npm run build` + `npm run lint` to check work.
+
+## Next.js 16.5
+Read the bundled docs in `node_modules/next/dist/docs/` before writing Next.js code. Agent rules from Next.js:
+@AGENTS.md
+
+`next dev` writes and restores the blocks in `AGENTS.md` itself (an uncommitted diff there usually comes from it). Don't hand-edit those blocks.
 
 ## Architecture
-_To be added once the app exists._
+- `src/app/` holds the App Router routes. `layout.tsx` wraps every page in `SiteHeader`, a `<main>` (max-w-5xl) and `SiteFooter`. The import alias `@/*` points to `src/*`.
+- New page: add a route folder under `src/app/`, then add its link to `NAV_LINKS` in `src/components/SiteHeader.tsx`.
+- Styling: Tailwind v4, set up CSS-first in `src/app/globals.css`. Its `@theme` block defines the brand colors `ink`, `cream` and `brass` (placeholders until Ponga supplies a brand). There is no `tailwind.config` or PostCSS file; Tailwind runs through a Turbopack loader rule in `next.config.ts`.
+- `next.config.ts` turns on `cacheComponents` and `partialPrefetching`. Read the bundled Cache Components docs before writing data-fetching or dynamic code.
+- Planned (not built yet): when a slice first needs business data, put it in one typed module (e.g. `src/data/business.ts`) that mirrors `business-facts.md`, and compute the weekend surcharge there in one place, not per page.

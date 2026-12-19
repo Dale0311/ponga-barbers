@@ -41,3 +41,14 @@ Located in Dolores, Capas, Tarlac - Infront of Waltermart
 - update new information
     example: The barber shop is closed on Christmas Day, etc, etc. 
 3. How cancellation work
+4. Exact Google Maps link of the shop (the map pin is approximate for now)
+5. Shop phone number
+6. Facebook page link
+7. Logo
+8. Photos of the shop, the barbers and their haircuts
+9. Tagline / slogan (the current one on the site is a placeholder)
+10. Walk-in or appointment? Can customers walk in, or must they book?
+11. Holidays: which days is the shop closed? Does the +50 weekend surcharge also apply on holidays?
+12. Payment: cash only, or also GCash / cards?
+13. Barber profiles: do Dan, KC, Dale, Pot, Jinu, Masta and Klear agree to have their names and photos on the site? Does each barber have a specialty?
+14. Does every barber charge the same price, or do senior barbers charge more?
